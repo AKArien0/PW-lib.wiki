@@ -3,14 +3,16 @@ A `Widget` itself is useless, and is the parent of every widget.
 It possesses an X and Y position, thus lending them to every other widget.
 
 Descendants :
-* > I'm typing !
+* [Container](https://github.com/AKArien0/PW-lib/wiki/Container)
+* [Image]()
+* [TextBox]()
 
-Constructor :
+##Constructor :
 ```cpp
 Widget(int set_pos_x, int set_pos_y)
 ```
 
-Methods :
+##Methods :
 * ```cpp
   void Widget.display()
   void Widget.hide()
