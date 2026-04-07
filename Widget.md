@@ -1,18 +1,16 @@
-A `Widget` itself is useless, and is the parent of every widget.
-
-It possesses an X and Y position, thus lending them to every other widget.
+A `Widget` itself is largely useless, not doing anything on it’s own. It implements the coordinates system that all other widgets inherit.
 
 Descendants :
 * [Container](https://github.com/AKArien0/PW-lib/wiki/Container)
-* [Image]()
-* [TextBox]()
+* [Image](https://github.com/AKArien0/PW-lib/wiki/Image)
+* [TextBox](https://github.com/AKArien0/PW-lib/wiki/TextBox)
 
-##Constructor :
+## Constructor :
 ```cpp
 Widget(int set_pos_x, int set_pos_y)
 ```
 
-##Methods :
+## Methods :
 * ```cpp
   void Widget.display()
   void Widget.hide()
