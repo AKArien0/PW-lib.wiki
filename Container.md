@@ -1,7 +1,7 @@
-A `Container` contains pointers to other widgets (`children`) and reciprocates `Widget` methods upon them. It adds it's own position values to that of it's `children`.
+A `Container` contains to other widgets (`children`). They are placed in a local space, where their coordinates are relative to the container.
 
-##Descendants :
-* [CursorMenu]()
+## Descendants :
+* [CursorMenu](https://github.com/AKArien0/PW-lib/wiki/CursorMenu)
 
 ##Constructors :
 ```cpp
@@ -14,9 +14,7 @@ Container::Container(int set_pos_x, int set_pos_y, std::vector<Widget*>* set_chi
 ```
 Creates a container at the specified position with the given children.
 
-##Methods :
-
-* [Widget]() methods are reciprocated upon it's children.
+## Methods :
 
 * ```cpp
   std::vector<Widget*>* get_children()
@@ -33,7 +31,7 @@ Creates a container at the specified position with the given children.
   ```
   Add children from a vector.
 
-##Destructor :
+## Destructor :
 
 ```cpp
 ~Container()
